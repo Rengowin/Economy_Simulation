@@ -833,6 +833,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Building (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_text
+      value: Hut
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_fontSize
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1206,6 +1218,22 @@ PrefabInstance:
     - target: {fileID: 5970691108502019076, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
       propertyPath: m_Name
       value: Building (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_text
+      value: Sawmill
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_fontSize
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2214,6 +2242,18 @@ PrefabInstance:
     - target: {fileID: 5970691108502019076, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
       propertyPath: m_Name
       value: Building
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_text
+      value: Wood Cutter
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_fontSize
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 6483141200222688381, guid: cc21d86fb23566e44a07a2fa37a7ab03, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

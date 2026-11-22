@@ -21,10 +21,14 @@ public class ProductionBuilding : MonoBehaviour, ITickable
     Storage localStorage;
 
     bool isWorking = false;
+    // mmm maybe not i was thinking here for the check if it should regiester or not but maybe not needed/ wrong class
+    bool isPreview = false;
 
     [Header("TickController dont need to be set but can :D")]
     [SerializeField]
     TickController tickController;
+
+    public bool IsPreview {  get { return isPreview; } set { isPreview = value; } }
 
     void OnEnable()
     {
