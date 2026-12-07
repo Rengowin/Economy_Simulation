@@ -1,50 +1,73 @@
-# Economy Simulation
+# EcoSim – Economy Simulation
 
-A small Unity/C# project inspired by economy and production systems from games
-such as Anno. The project currently focuses on implementing and learning the
-underlying gameplay and simulation systems before working on visuals. Visuals
-may be added later using simple assets or custom models.
+EcoSim is a personal game development project inspired by city-building and economic simulation games such as Anno. It focuses on interconnected gameplay systems, resource management, production chains, and population simulation, gradually evolving from a technical prototype into a playable city-building game.
+
+## Technologies
+
+Unity 6 (6000.6.4f1), C#, Universal Render Pipeline (URP), Unity Input System, ScriptableObjects and Shader Graph.
 
 ## Core Features
 
-- **Central Tick System:** Gameplay systems can register with a central
-  TickController instead of requiring their own Update() loops.
+### Economy and Production
 
-- **Data-Driven Production:** Production buildings use reusable recipes to
-  define their inputs, outputs and production time. Currently implemented
-  examples include a Woodcutter and Sawmill.
+- Central tick-based simulation using an `ITickable` interface, with adjustable simulation speed and pause functionality.
+- Data-driven production recipes with configurable inputs, outputs and production times.
+- Global resource storage shared by production, construction and population systems.
+- ScriptableObject-based resource definitions.
+- Basic production chains, including wood and plank production.
 
-- **Resource Storage:** A global storage system manages available resources
-  used by production and construction.
+### Population and Needs
 
-- **Building System:** Buildings use reusable building data and construction
-  costs. The BuildingManager checks whether the required resources are
-  available before spawning a building and deducting its cost.
+- Residential buildings with configurable population capacity.
+- Population-dependent resource consumption, including fractional consumption accumulated over time.
+- Data-driven needs with configurable population thresholds for unlocking.
+- Individual resource supply and fulfillment calculations.
+- Population growth influenced by average needs fulfillment.
 
-- **Input System:** Unity's Input System is used for test controls and
-  spawning buildings during development.
+### Building and Construction
 
-- **Population System:** Residential buildings track their current and maximum
-  population. Population grows over time, with the growth speed currently
-  influenced by the availability of a test resource.
+- ScriptableObject-based building definitions with construction costs and footprints.
+- Resource availability checks before construction.
+- Building selection through UI and mouse-based placement.
+- Physics-based overlap detection.
+- Transparent building previews with real-time green/red placement feedback using a custom Shader Graph material.
 
-- **Population Needs:** Population needs are defined using ScriptableObjects, allowing different resources to have configurable consumption rates and population requirements for unlocking. The PopulationNeedsController tracks individual needs and consumes resources from storage over time.
-  
+### Player Interaction
+
+- Camera movement, rotation and zoom.
+- Building selection and placement cancellation.
+- Basic resource and population overview.
+- Simulation speed controls.
+
+## Architecture and Design
+
+Dedicated components manage production, storage, population, construction, input and simulation timing. ScriptableObjects define resources, recipes, buildings and population needs, allowing content to be extended without rewriting the underlying gameplay logic for each new building or resource.
+
+The central tick system lets simulation components register for gameplay updates independently of Unity's regular frame-based Update loop.
+
 ## Current Development State
 
-The project currently focuses on gameplay logic and system architecture.
-Production, resource storage, building costs and basic population growth are
-implemented and connected.
-The project currently includes production, resource storage, building construction, basic population growth, and an initial population needs system.
+EcoSim is an early-stage gameplay and technical prototype. Visuals are intentionally kept as placeholder cubes while development focuses on gameplay mechanics and system architecture.
 
-Population needs can now be unlocked based on population size and consume resources over time. Wood is currently used as the first test resource. Population growth still uses the previous resource-availability calculation and has not yet been integrated with the new needs system.
+Building placement currently uses free positioning and physics-based overlap detection. The preview indicates whether a position is available; construction costs are checked separately when placing a building.
 
-Visuals are intentionally kept as simple placeholder cubes while the core
-simulation systems are developed.
+## Planned Features
 
-## Pictures
+- Grid-based building placement
+- Additional resources and production chains
+- Expanded population and needs systems
+- Improved construction validation
+- Improved user interface and gameplay feedback
 
-### 18.09
+The scope and architecture may evolve during development.
+
+## Development Progress
+
+### December 7, 2026 – Building Placement Preview
+
+Implemented a transparent building preview that follows the mouse and uses the same placement validator as the construction system. Green indicates an available position; red indicates an overlap with an existing building.
+
+### September 18, 2026
 
 Each Woodcutter produces 1 Wood every 5 seconds.
 
@@ -56,7 +79,7 @@ produces 1 Plank every 5 seconds.
 
 <img width="1602" height="901" alt="Only one Sawmill can be spawned because there is not enough Wood" src="https://github.com/user-attachments/assets/77864bd2-b461-4cdf-af38-76a13829f856" />
 
-### 21.09
+### September 21, 2026
 
 Basic population growth test. Each residential building gains 1 population
 every 2 seconds until reaching its maximum population.
@@ -74,7 +97,7 @@ Different needs can later have their own consumption rates.
 
 <img width="1422" height="620" alt="Resource-dependent population growth test" src="https://github.com/user-attachments/assets/bbf38082-3594-4462-a7dd-c0ae3dd10d97" />
 
-### 12.10
+### October 12, 2026
 
 Implemented the first version of the population needs system. Needs are defined through ScriptableObjects and can be unlocked based on population size.
 
@@ -83,4 +106,3 @@ Each need tracks its resource consumption over time, including fractional amount
 The first test uses 100 population consuming 1 Wood per minute. The next step is to connect the needs system to population growth and handle insufficient resources.
 
 <img width="1550" height="332" alt="populationEatsNowStuff" src="https://github.com/user-attachments/assets/273b9f25-dc19-4799-aebd-8c6b5fd49133" />
-
