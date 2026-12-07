@@ -63,10 +63,6 @@ The scope and architecture may evolve during development.
 
 ## Development Progress
 
-### December 7, 2026 – Building Placement Preview
-
-Implemented a transparent building preview that follows the mouse and uses the same placement validator as the construction system. Green indicates an available position; red indicates an overlap with an existing building.
-
 ### September 18, 2026
 
 Each Woodcutter produces 1 Wood every 5 seconds.
@@ -107,21 +103,25 @@ The first test uses 100 population consuming 1 Wood per minute. The next step is
 
 <img width="1550" height="332" alt="populationEatsNowStuff" src="https://github.com/user-attachments/assets/273b9f25-dc19-4799-aebd-8c6b5fd49133" />
 
-### ???
+### October 26, 2026 – First Resource UI
 
-UI, later planet do use sprites or when a stroge building exists for the ressources maybe the importen will still be thery
+Implemented an initial resource overview. Resource icons are planned for a later version, and the interface may evolve as storage buildings are introduced.
 
-<img width="962" height="611" alt="UI frist implemenmtation" src="https://github.com/user-attachments/assets/80c4f117-c25c-4050-89c4-35dbdbcee1af" />
-
-
-### Dezember 7, 2026
-
-can be placed (green transperent)
-
-<img width="1447" height="1085" alt="Screenshot 2026-12-07 141546" src="https://github.com/user-attachments/assets/c1f6bb6e-7366-4edc-aa88-ca9c6b87865c" />
-
-cant be placed (red transperent)
-
-<img width="200" height="183" alt="Screenshot 2026-12-07 141508" src="https://github.com/user-attachments/assets/4c86e47f-ac74-4833-9337-f55bb52364d3" />
+<img width="962" height="611" alt="First resource UI implementation" src="https://github.com/user-attachments/assets/80c4f117-c25c-4050-89c4-35dbdbcee1af" />
 
 
+### December 7, 2026 – Building Placement Preview
+
+Implemented a transparent building preview that follows the mouse and uses the same placement validator as the construction system. Green indicates an available position; red indicates an overlap with an existing building.
+
+Valid placement (green transparent preview).
+
+<img width="1447" height="1085" alt="Green building placement preview" src="https://github.com/user-attachments/assets/c1f6bb6e-7366-4edc-aa88-ca9c6b87865c" />
+
+Invalid placement (red transparent preview).
+
+<img width="200" height="183" alt="Red building placement preview" src="https://github.com/user-attachments/assets/4c86e47f-ac74-4833-9337-f55bb52364d3" />
+
+## AI Assistance
+
+AI tools were used to assist with writing, proofreading, and structuring this documentation, as well as supporting development through brainstorming, technical explanations, code suggestions, and troubleshooting.
